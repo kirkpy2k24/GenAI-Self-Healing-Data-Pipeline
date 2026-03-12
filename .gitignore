@@ -1,0 +1,42 @@
+# Environment and secrets
+.env
+.env.override
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+*.egg
+
+# Apache HOP distribution (large binary, download separately)
+hop/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+
+# Logs (keep structure, ignore content)
+logs/*.log
+logs/archive/
+
+# Temporary files
+*.tmp
+*.bak

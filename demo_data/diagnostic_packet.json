@@ -1,0 +1,19 @@
+{
+  "failure_context": {
+    "pipeline_name": "P_Process_Sales.hpl",
+    "failed_transform": "Select values",
+    "timestamp": "2025-08-25T15:30:17Z",
+    "logChannelId": "abc123-def456-789"
+  },
+  "error_log": "ERROR: Select values.0 - product_price String : couldn't convert String to number : Unparseable number: \"€10.99\"",
+  "pipeline_metadata": {
+    "input_file": "sales_data_drifted.csv",
+    "expected_schema": {
+      "product_id": "Integer",
+      "sale_date": "Date", 
+      "quantity": "Integer",
+      "product_price": "Number"
+    }
+  },
+  "sample_failed_data": "product_id,sale_date,quantity,product_price,product_category\n101,2025-08-25,5,\"€10.99\",Electronics"
+}

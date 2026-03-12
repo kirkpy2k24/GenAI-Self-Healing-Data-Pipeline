@@ -1,0 +1,11 @@
+product_id,sale_date,quantity,product_price,product_category
+101,2025-08-25,5,€10.99,Electronics
+102,2025-08-25,3,€25.50,Home & Garden
+103,2025-08-25,2,€99.99,Electronics
+104,2025-08-25,1,€149.99,Electronics
+105,2025-08-25,4,€7.99,Books
+106,2025-08-25,6,€15.25,Home & Garden
+107,2025-08-25,2,€45.00,Clothing
+108,2025-08-25,8,€3.99,Books
+109,2025-08-25,1,€299.99,Electronics
+110,2025-08-25,3,€19.95,Books

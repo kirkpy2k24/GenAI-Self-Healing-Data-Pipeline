@@ -1,0 +1,32 @@
+{
+  "root_cause": "The 'Select values' transform failed due to an inability to convert a string to a number, caused by the presence of a currency symbol (\u20ac) in the 'product_price' field. This indicates a data quality issue where the input data format does not match the expected schema.",
+  "action": "MODIFY_PIPELINE",
+  "confidence": 0.95,
+  "remediation": {
+    "transform_modifications": [
+      {
+        "transform_name": "Select values",
+        "modification": "Add a 'String operations' transform before 'Select values' to remove non-numeric characters from the 'product_price' field."
+      },
+      {
+        "transform_name": "String operations",
+        "configuration": {
+          "fields_to_modify": [
+            {
+              "field_name": "product_price",
+              "operation": "remove_characters",
+              "characters": "\u20ac$"
+            }
+          ],
+          "description": "This transform will clean the 'product_price' field by removing any currency symbols, ensuring it can be successfully converted to a number."
+        }
+      }
+    ]
+  },
+  "agent_info": {
+    "model": "GPT-4-Turbo + HOP-Healing-Agent-v2.0",
+    "timestamp": "2025-08-25T09:30:39.926467",
+    "ai_backend": "OpenAI GPT-4-Turbo-Preview",
+    "processing_time_ms": 150
+  }
+}
