@@ -428,7 +428,6 @@ Each healing event produces a JSON-Lines record:
 ```
 .
 ├── README.md                              # This file
-├── CLAUDE.md                              # AI assistant project context
 ├── LICENSE                                # MIT License
 ├── requirements.txt                       # Python dependencies
 ├── .env.example                           # Environment variable template
